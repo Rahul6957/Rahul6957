@@ -74,44 +74,66 @@ Q1. What is Virtual Machine ? --------------------
 Process-----------------
 multithreading------------------
 multiprocessing-----------------
-unsafe
-fixed
-etity
-drapper
-tag helper
-ioc
-dependency injection 
-http pipeline
-filters
+unsafe-----------
+fixed---------------
+etity----------------
+drapper------------------
+tag helper------------------
+ioc----------------------
+filters---------------------
+
 coculization
 web sockets
 signal R
 MQII
-What is a constructor?
-What is a property?
-Difference between field and property
 What are access modifiers?
 What is public, private, protected, internal?
-
-
 What is readonly?
-MVC VS Minimal
 Difference between var, dynamic, and object
 What is nullable type?
 Why do we use virtual and override?
-4. Exception Handling ⭐⭐⭐⭐
 What is an exception?
 What is try?
 What is catch?
 What is finally?
 What is throw?
-Difference between throw and throw ex
 Can we have multiple catch blocks?
-What happens if an exception is not handled?
-6. Web API ⭐⭐⭐⭐⭐
- Web API?
+
+java 
+jdk
+c#
+
+What is ASP.NET Core vs What is ASP.NET ?
+C# and Dot net deference
+
+sdk
+dot net 
+React 
+tsx
+jsx
+python
+Express
+Node.js
+pytest 
+pywrites
+Web API?
+MVC VS Minimal
+Difference between MVC and Web API
+What is Entity Framework Core?
+What is ORM?
  REST API?
 Fast Api
+connection Pool
+ repository 
+services
+controller
+routes
+model
+Entity
+What is routing?
+What is middleware?
+Model Binding
+propertyes
 What is HTTP?
 What are HTTP methods?
 GET
@@ -119,6 +141,9 @@ POST
 PUT
 PATCH
 DELETE
+dependency injection ---------------------------
+http pipeline
+
 What is JSON?
 What is status code?
 What is 200 OK?
@@ -128,9 +153,7 @@ What is 401 Unauthorized?
 What is 404 Not Found?
 What is 500 Internal Server Error?
 What is Swagger?
-Difference between MVC and Web API
-What is Entity Framework Core?
-What is ORM?
+
 What is primary key?
 What is foreign key?
 What is one-to-many relationship?
@@ -145,20 +168,15 @@ what is dump and load in file handling
 what is Dunder method
 secondary and primery thread 
 gc is low level  proverety when thread are working on high preverty task then gc are stop when no any high preverty then gc come and check un useble object and clean it 
-Socket Programming 
-defference library and package and module
 
-What is ASP.NET Core vs What is ASP.NET ?
-C# and Dot net deference
+defference library and package and module
 
 
 What is an Action Method?
 What is IActionResult?
 What is return View()?
 What is RedirectToAction()?
-What is routing?
-What is middleware?
-What is dependency injection?
+
 What is model binding?
 What is ViewBag?
 What is ViewData?
@@ -168,24 +186,4 @@ What is a Partial View?
 What is Razor?
 What is @model in Razor?
 ##################################################################################################
-java 
-jdk
-c#
-sdk
-dot net 
-React 
-tsx
-jsx
-python
-Express
-Node.js
-pytest 
-pywrites
-connection Pool
- repository 
-services
-controller
-routes
-model
-Entity
-propertyes
+
