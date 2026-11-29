@@ -1,1 +1,166 @@
+Part 1: MySQL Theoretical Interview Questions
+A. Basic Level
+1. What is MySQL?
+2. What is a Database?
+3. What is DBMS?
+4. What is RDBMS?
+5. What is the difference between DBMS and RDBMS?
+6. What is a Table?
+7. What are Rows and Columns?
+8. What is a Primary Key?
+9. What is a Foreign Key?
+10. What is a Unique Key?
+11. What is the difference between Primary Key and Unique Key?
+12. What is NULL?
+13. What is the difference between NULL, 0 and Empty String?
+14. What are Constraints in MySQL?
+15. What is AUTO_INCREMENT?
+B. SQL Commands
+16. What is SQL?
+17. What is the difference between SQL and MySQL?
+18. What are DDL, DML, DQL, DCL and TCL?
+19. What is the difference between DELETE, DROP and TRUNCATE?
+20. What is the difference between WHERE and HAVING?
+21. What is the difference between ORDER BY and GROUP BY?
+22. What is the difference between DISTINCT and GROUP BY?
+23. What is the difference between UPDATE and ALTER?
+24. What is the difference between UNION and UNION ALL?
+25. What is the LIKE operator?
+26. What are IN, BETWEEN and EXISTS operators?
+C. Joins
+27. What is a JOIN in MySQL?
+28. What are the different types of JOINs?
+29. What is INNER JOIN?
+30. What is LEFT JOIN?
+31. What is RIGHT JOIN?
+32. What is CROSS JOIN?
+33. What is SELF JOIN?
+34. What is the difference between INNER JOIN and LEFT JOIN?
+35. What is the difference between JOIN and UNION?
+36. Can we join multiple tables in a single query?
+D. Advanced Level
+37. What is a Subquery?
+38. What is a Correlated Subquery?
+39. What is a View?
+40. What is an Index?
+41. Why do we use Indexes?
+42. What are the advantages and disadvantages of Indexes?
+43. What is a Composite Index?
+44. What is a Stored Procedure?
+45. What is a Function in MySQL?
+46. What is a Trigger?
+47. What is an Audit Table?
+48. What is a Cursor?
+49. What is a Transaction?
+50. What are ACID properties?
+51. What are COMMIT and ROLLBACK?
+52. What is Normalization?
+53. What are 1NF, 2NF and 3NF?
+54. What is Denormalization?
+55. What is the difference between CHAR and VARCHAR?
+56. What is the difference between NOW() and CURDATE()?
+57. What is a Deadlock?
+58. What is Database Backup and Recovery?
+Part 2: MySQL Coding Round Questions
+These are important practical SQL queries.
+Level 1: Basic Queries
+Assume we have the following table:
 
+Students
+Id	Name	Age	City	Marks
+1	Rahul	23	Pune	85
+2	Amit	22	Mumbai	75
+3	Priya	24	Pune	90
+4	Sneha	21	Nashik	65
+5	Akash	23	Mumbai	80
+6	Neha	22	Pune	90
+
+
+Write SQL queries for:
+1. Display all students.
+2. Display only student names.
+3. Find students whose age is greater than 22.
+4. Find students from Pune.
+5. Find students whose marks are greater than 80.
+6. Display students in ascending order of marks.
+7. Display students in descending order of marks.
+8. Find students whose names start with 'A'.
+9. Find students whose names end with 'a'.
+10. Display the first three students.
+11. Find distinct cities.
+12. Count total students.
+13. Find maximum marks.
+14. Find minimum marks.
+15. Find average marks.
+Level 2: GROUP BY and HAVING
+16. Find the total number of students in each city.
+17. Find average marks for each city.
+18. Find maximum marks in each city.
+19. Find minimum marks in each city.
+20. Display cities having more than two students.
+21. Find cities where average marks are greater than 80.
+22. Count students whose age is 23.
+23. Find duplicate marks.
+24. Find the second-highest marks.
+25. Find the third-highest marks.
+Level 3: Joins
+Consider two tables.
+
+Students
+Id	Name	CourseId
+1	Rahul	101
+2	Amit	102
+3	Priya	101
+4	Sneha	103
+
+
+Courses
+CourseId	CourseName
+101	Java
+102	Python
+103	.NET
+104	React
+
+
+Write queries for:
+26. Display student names with their course names.
+27. Display all students, including students without matching courses.
+28. Display all courses, including courses without students.
+29. Find students who are not assigned to any course.
+30. Find courses that have no students.
+31. Count students in each course.
+32. Display students enrolled in Java.
+33. Join three tables and retrieve student details with course and department names.
+Level 4: Subqueries
+34. Find the student who has the highest marks.
+35. Find students who have marks greater than the average marks.
+36. Find the second-highest salary from an Employee table.
+37. Find employees earning more than their department's average salary.
+38. Find students enrolled in the same course as Rahul.
+39. Find the employee with the third-highest salary.
+40. Find departments having more employees than the average department employee count.
+Level 5: Advanced SQL Coding
+41. Find duplicate records in a table.
+42. Delete duplicate records while keeping one record.
+43. Find the Nth highest salary.
+44. Find employees who joined in the last 30 days.
+45. Find the top three highest-paid employees in each department.
+46. Find consecutive duplicate records.
+47. Display employees who do not have a manager.
+48. Swap values of two columns.
+49. Find the running total of employee salaries.
+50. Rank employees based on salary using window functions.
+Part 3: Practical Database Questions
+Interviewers may also ask you to write complete database operations.
+1. Create a Student table with Primary Key and NOT NULL constraints.
+2. Create a Department table and establish a Foreign Key relationship.
+3. Insert five student records.
+4. Update a student's details.
+5. Delete a student record.
+6. Add a new column to an existing table.
+7. Create an Index on the Email column.
+8. Create a Stored Procedure to get all students.
+9. Create a Stored Procedure to insert student details.
+10. Create a Trigger to maintain student update history.
+11. Create an Audit Table.
+12. Write a transaction using COMMIT and ROLLBACK.
