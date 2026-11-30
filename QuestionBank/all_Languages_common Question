@@ -81,41 +81,44 @@ drapper------------------
 tag helper------------------
 ioc----------------------
 filters---------------------
+protocol--------
+udp---------------
+tcp------------
+http-----------------
+https-----------------------
+web sockets------------
+socket programing----------------
+signal R---------------------------
+What are access modifiers?-----------------------
+What is public, private, protected, internal?---------------
+What is readonly?--------------
+Difference between var, dynamic, and object-------------------------------
+What is nullable type?------------------------------
+What is an exception?--------------------
+What is try?---------------------
+What is catch?--------------------
+What is finally?-----------------
+What is throw?------
+Can we have multiple catch blocks?---------------------
 
-coculization
-web sockets
-signal R
-MQII
-What are access modifiers?
-What is public, private, protected, internal?
-What is readonly?
-Difference between var, dynamic, and object
-What is nullable type?
-Why do we use virtual and override?
-What is an exception?
-What is try?
-What is catch?
-What is finally?
-What is throw?
-Can we have multiple catch blocks?
-
-java 
+java what is need to run the program like jdk
 jdk
 c#
-
-What is ASP.NET Core vs What is ASP.NET ?
-C# and Dot net deference
-
 sdk
 dot net 
+C# and Dot net deference
+What is ASP.NET Core vs What is ASP.NET ?
+
 React 
 tsx
 jsx
 python
-Express
-Node.js
 pytest 
 pywrites
+js
+Express
+Node.js
+v8 engeen
 Web API?
 MVC VS Minimal
 Difference between MVC and Web API
