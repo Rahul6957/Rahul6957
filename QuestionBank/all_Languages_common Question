@@ -120,15 +120,12 @@ tsx-----------
 jsx-------------
 static typing--------------
 Dynamic typing-------------
-Web API?
-MVC VS Minimal
-Difference between MVC and Web API
-What is Entity Framework Core?
-What is ORM?
- REST API?
-Fast Api
-local storage and setion storage 
-connection Pool
+Web API?-------------
+MVC VS Minimal------------
+What is Entity Framework Core?---------------------
+What is ORM?----------------------
+ REST API?  vs  Fast Api ------------------
+local storage and setion storage ------------------
  repository 
 services
 controller
